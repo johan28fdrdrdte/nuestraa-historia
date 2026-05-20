@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestra Historia</title>
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- 💖 VIDEO CINE -->
+<div id="videoCine" class="video-cine">
+
+    <div class="video-contenido">
+
+        <video controls>
+            <source src="assets/video/mi-video.mp4" type="video/mp4">
+        </video>
+
+        <button onclick="cerrarVideo()">Cerrar</button>
+
+    </div>
+
+</div>
+
+<!-- 🤍 CORAZONES BLANCOS -->
+<div class="hearts"></div>
+
+<!-- 🌌 FONDO -->
+<div class="overlay"></div>
+<div class="particles"></div>
+
+<!-- 💖 PORTADA -->
+<main class="hero">
+
+    <nav class="navbar">
+        <h2 class="logo">Para ti ♡</h2>
+    </nav>
+
+    <section class="content">
+
+        <h1 class="title">Nuestra Historia</h1>
+
+        <p class="subtitle">No soy bueno diciendo todo esto...</p>
+
+        <p class="message">pero necesitabas saberlo.</p>
+
+        <button class="start-btn" id="startButton">
+            Comenzar ♡
+        </button>
+
+    </section>
+
+</main>
+
+<!-- 💖 RECUERDOS -->
+<section class="memories-page">
+
+    <h1 class="memories-title">🤍 Nuestros recuerdos</h1>
+
+    <div class="cards-container">
+
+        <!-- CARTA 1 -->
+        <div class="memory-card">
+            <img src="assets/img/recuerdo1.jpg" onclick="abrirCarta('carta1')">
+
+            <h2> Mi mujercita bella 🤍😍</h2>
+
+            <p>
+                Quiero que sepas que desde que llegaste a mi vida todo cambió de una forma que ni yo mismo esperaba. Hay días en los que me pongo a pensar en lo afortunado que soy de haberte encontrado, porque no eres solo alguien especial para mí, eres esa parte que me hacía falta sin saberlo.
+
+                Me gusta todo de ti: tu forma de hablar, tu manera de sonreír, incluso esos pequeños detalles que tal vez tú no notas, pero que a mí me encantan. Contigo las cosas se sienten más bonitas, más tranquilas, más reales.
+
+                No siempre sé expresarlo bien, pero lo que siento por ti es grande. Es un cariño que crece todos los días, que me hace quererte más y valorar más cada momento contigo. No eres solo importante en mi vida, eres una de las razones por las que sonrío sin darme cuenta.
+
+                Solo quería que lo supieras de la forma más sincera posible: te quiero mucho, de verdad, y agradezco cada instante que puedo compartir contigo. 🤍
+            </p>
+
+        </div>
+
+        <!-- CARTA 2 -->
+        <div class="memory-card">
+            <img src="assets/img/recuerdo2.jpg" onclick="abrirCarta('carta2')">
+
+            <h2> Mi grado 🎓</h2>
+
+            <p>
+                Ese día de mi grado fue muy especial para mí, pero hay algo que lo hizo aún más importante: tú estuviste ahí conmigo. Sentirte a mi lado, verte acompañándome en un momento tan significativo de mi vida, me hizo muy feliz de una forma que no se puede explicar fácil.
+
+                De verdad valoro mucho que hayas estado conmigo en un día así, porque no solo fuiste una presencia, fuiste alguien que me dio tranquilidad, alegría y orgullo de tenerte a mi lado. Ese tipo de cosas no se olvidan.
+
+                Por eso quiero que también sepas algo importante: así como tú estuviste en un momento clave para mí, yo quiero estar en los tuyos. Quiero acompañarte en tus logros, en tus días buenos y también en los difíciles. Quiero ser alguien en quien puedas confiar y apoyarte, como tú lo hiciste conmigo.
+
+                Gracias por haber estado en mi grado, pero sobre todo gracias por estar en mi vida. 🤍🥹
+            </p>
+
+        </div>
+
+        <!-- CARTA 3 -->
+        <div class="memory-card">
+            <img src="assets/img/recuerdo3.jpg" onclick="abrirCarta('carta3')">
+
+            <h2>Nuestro triunfo 🏆🥇</h2>
+
+            <p>
+                Ese campeonato de fútbol nunca se me va a olvidar, no solo por la victoria, sino por todo lo que vivimos juntos. Desde el inicio sabía que para ti no era fácil, que tenías muchos miedos, dudas y momentos en los que sentías que no ibas a poder.
+
+                Pero aun así seguiste ahí. No te rendiste. Confiaste en mí, en el equipo y, sobre todo, confiaste en ti misma cuando más lo necesitabas. Y eso es algo que admiro mucho de ti, porque aunque el miedo estaba presente, tu corazón y tu esfuerzo estuvieron por encima de todo.
+
+                Verte darlo todo en la cancha, luchar cada balón y no dejarte vencer por el miedo me hizo sentir orgulloso de ti. No solo ganamos un campeonato, ganamos una experiencia que nos unió más y que me demostró lo fuerte que eres.
+
+                Gracias por confiar en mí en ese momento, pero sobre todo gracias por no rendirte. Yo siempre voy a recordar ese día como uno de los más bonitos, porque lo ganamos juntos, con esfuerzo, corazón y con todo lo que somos. 🏐
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTÓN SIGUIENTE -->
+    <div class="next-page-container">
+        <button class="next-btn" onclick="mostrarCartaFinal()">
+            Siguiente ♡
+        </button>
+    </div>
+
+    <!-- BOTÓN VIDEO -->
+    <div class="video-page-container">
+        <button class="video-btn" onclick="abrirVideo()">
+            Ver video ♡
+        </button>
+    </div>
+
+</section>
+
+<!-- 💌 CARTAS -->
+<div id="carta1" class="carta">
+    <div class="contenido-carta">
+        <h2>Mujer hermosa 😍</h2>
+        <p id="textoCarta"></p>
+        <button onclick="cerrarCarta('carta1')">Cerrar</button>
+    </div>
+</div>
+
+<div id="carta2" class="carta">
+    <div class="contenido-carta">
+        <h2> ame mi gradoo 🥹</h2>
+        <p>Fue un momento muy especial para mi 🤍</p>
+        <button onclick="cerrarCarta('carta2')">Cerrar</button>
+    </div>
+</div>
+
+<div id="carta3" class="carta">
+    <div class="contenido-carta">
+        <h2>Nuestro triunfo 🥇🏆</h2>
+        <p>Contigo todo es especial 🤍</p>
+        <button onclick="cerrarCarta('carta3')">Cerrar</button>
+    </div>
+</div>
+
+<!-- 💖 CARTA FINAL -->
+<div id="cartaFinal" class="carta-final">
+
+    <div class="contenido-carta-final">
+
+        <h1>🤍 Para ti</h1>
+
+        <p>Cada momento contigo es único y especial 🤍🥹</p>
+
+        <p>Gracias por estar en mi vida Jimena 😘</p>
+
+        <button onclick="cerrarCartaFinal()">Cerrar</button>
+
+    </div>
+
+</div>
+
+<!-- 💖 MENSAJE FINAL -->
+<div id="mensajeFinal" class="mensaje-final">
+
+    <div class="mensaje-contenido">
+
+        <h1>💖</h1>
+
+        <p id="textoFinal"></p>
+
+        <button onclick="cerrarMensajeFinal()">Cerrar</button>
+
+    </div>
+
+</div>
+
+<!-- 🎵 AUDIO -->
+<audio id="bgMusic" loop autoplay>
+    <source src="assets/audio/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- JS -->
+<script src="scripts/main.js"></script>
+<script src="scripts/audio.js"></script>
+
+</body>
+
+</html>
